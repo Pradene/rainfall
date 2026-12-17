@@ -2,7 +2,7 @@ Inside this level we have a file case.c and the executable case
 
 ```bash
 $ ls -l
-total 24
+total 28
 -rwsr-x--- 1 flag00  level00 16792 Jun  9  2026 case
 -r--r--r-- 1 level00 level00  2416 Jun  9  2026 case.c
 -r--r--r-- 1 level00 level00    77 Jun  9  2026 README
@@ -130,4 +130,3 @@ $ (python3 exploit.py ; cat) | env -i ./case
 cat /home/flag00/.pass
 czugaihitjx0lys47blkh0qwtzz1c9g6
 ```
-
